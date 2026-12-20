@@ -192,3 +192,7 @@ FSR 4.0.2 ML frame generation compiles a pipeline that fetches from a 64-bit int
 - [ffx-vk-linux](https://github.com/DuIslingr/ffx-vk-linux) is MIT; see [its notice](Plugins/FSR/ffx-vk-linux.LICENSE). Local modifications, including frame generation, are in `Native/ffx-vk-linux-rdna4.patch`.
 - The RADV patch in `DriverPatches/` is a patch to [Mesa](https://mesa3d.org/) and is under Mesa's MIT license. The engine patches in `EnginePatches/` are minimal diffs for Unreal Engine licensees; see [their license note](EnginePatches/LICENSE).
 - See the [third-party notices](Plugins/FSR/THIRD-PARTY-NOTICES.md) for the bundled upstream texts and SDK binary checksums. The release uses Vulkan, OpenSSL, libdrm, and SPIRV-Tools from the system and has no Adrenalin driver dependency.
+
+## GitHub metrics
+
+[![TheAssFoundation GitHub metrics](https://raw.githubusercontent.com/TheAssFoundation/ass-reconnect/refs/heads/metrics/metrics.svg)](https://github.com/TheAssFoundation)
