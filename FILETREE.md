@@ -90,3 +90,5 @@ fsr4-unreal-linux/
         ├── FsrVulkanTestMode.cpp       Animated scene, quality/provider exercises and capture
         └── VulkanSecondaryStateRepro.{h,cpp}  Engine-only parallel raster probe with pixel readback
 ```
+
+- `LICENSE`: MIT license for the project's own code (third-party parts keep their own notices)

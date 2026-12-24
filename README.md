@@ -187,6 +187,7 @@ FSR 4.0.2 ML frame generation compiles a pipeline that fetches from a 64-bit int
 
 ## Licenses and credits
 
+- This project's own code (`Source/`, `Native/` and every other file that carries no other notice) is under the MIT license in the top-level [LICENSE](LICENSE). The parts listed below keep their own licenses.
 - AMD's [official Unreal plugin](https://gpuopen.com/learn/ue-fsr/) is the basis for this port and carries its own [MIT notice](Plugins/FSR/LICENSE.txt).
 - The [bundled AMD SDK 2.4.0 license](Plugins/FSR/Source/fidelityfx-sdk/Kits/FidelityFX/docs/license.md) lists the Vulkan and DirectX 12 loader and upscaler DLLs and the Vulkan frame generation DLL under its MIT-style exception. These are redistributed unmodified.
 - [ffx-vk-linux](https://github.com/DuIslingr/ffx-vk-linux) is MIT; see [its notice](Plugins/FSR/ffx-vk-linux.LICENSE). Local modifications, including frame generation, are in `Native/ffx-vk-linux-rdna4.patch`.
