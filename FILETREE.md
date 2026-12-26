@@ -19,6 +19,8 @@ fsr4-unreal-linux/
 │   └── UE-5.6.1-PSOPrecaching-in-editor/           Opt-in PSO precaching and compile-on-miss in editor builds
 ├── DriverPatches/
 │   └── mesa-radv-r64-sampled/         RADV 64-bit integer sampled image fetches (needed for FSR 4 ML frame generation)
+│       ├── autopatch/                 ue-radv-patch: rebuilds Unreal's private driver for each new Mesa (README, tests/, systemd/)
+│       └── candidates/                AI-repaired patches, one per Mesa version, waiting for test and "accept"
 ├── Upstream/
 │   ├── Epic-VulkanRHI-report.md        Unsubmitted Epic issue with evidence and reproduction
 │   └── Forum-follow-up.md             Unsubmitted response to the related Vulkan thread

@@ -1,0 +1,7 @@
+[Unit]
+Description=Look at Unreal's patched RADV driver after login and once a day
+[Timer]
+OnStartupSec=5min
+OnUnitActiveSec=1d
+[Install]
+WantedBy=timers.target

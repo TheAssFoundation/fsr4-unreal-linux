@@ -1,0 +1,13 @@
+[Unit]
+Description=Keep Unreal's patched RADV driver in step with the installed Mesa
+StartLimitIntervalSec=0
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/sleep 3
+ExecStart=%h/.local/bin/ue-radv-patch check
+Nice=10
+IOSchedulingClass=idle
+MemoryHigh=8G
+MemoryMax=12G
+MemorySwapMax=4G
+TimeoutStartSec=2h

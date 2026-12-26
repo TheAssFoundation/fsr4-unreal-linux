@@ -1,3 +1,11 @@
+# Session — 2026-12-25 — Automatic driver patcher (ue-radv-patch)
+
+- **Done:** `DriverPatches/mesa-radv-r64-sampled/autopatch/`, installed and enabled for this user. Unreal (through `ue-project`) now uses Mesa 26.3.3 + the patch (`51cf647c46cd5a60`); the earlier 27.0-devel build is `previous`.
+- **Tested in a private copy:** patch no longer applies (one AssCode job, into a throwaway queue), a bad and a good repaired patch, accept, rollback, damaged driver, no internet; live: build, trigger on a changed folder, `ue-project` dry run and its fallback.
+- **Bug found by those tests and fixed:** the 64-bit check ignored its own exit code (pipefail plus `|| true` reset PIPESTATUS), so an unpatched driver was accepted. It now needs a printed PASS.
+- **Not tested:** Unreal itself on the new driver, a real AI repair, the trigger from a real pacman run.
+- **Next:** owner starts a project with `ue-project` and checks FSR 4 ML frame generation; `ue-radv-patch rollback` if anything is off.
+
 # Session — 2026-12-11 (later) — Release v4.2.0-linux
 
 - **Build stage:** plugin `4.2.0-linux` (Version 5) packaged with `Native/package-plugin.sh`: `artifacts/FSR-4.2.0-linux-UE5.6.1-Linux-x86_64.zip`, SHA-256 751d5bb4…075e, 294 files, integrity OK, SDK checksums OK, frame generation DLL and module present. Not run from an extracted copy (another session's editor held the single-editor slot); the runtime libraries are byte-identical to production.

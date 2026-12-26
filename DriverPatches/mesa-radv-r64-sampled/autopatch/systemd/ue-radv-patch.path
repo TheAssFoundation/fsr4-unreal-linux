@@ -1,0 +1,7 @@
+[Unit]
+Description=Look at Unreal's patched RADV driver after every pacman change
+[Path]
+PathChanged=/var/lib/pacman/local
+PathChanged=%h/Documents/fsr4-unreal-linux/DriverPatches/mesa-radv-r64-sampled/candidates
+[Install]
+WantedBy=default.target
